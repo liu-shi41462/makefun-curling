@@ -1,0 +1,1 @@
+{"description":"House Call — an original top-down curling game, entry for make.fun bounty best-curling-game-20261228-2125","engines":{"node":">=22.18"},"license":"MIT","name":"house-call-curling","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
