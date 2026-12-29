@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg) ![rank](https://make.fun/badge/best-curling-game-20261228-2125/liu-shi41462/makefun-curling/rank.svg) ![reward](https://make.fun/badge/best-curling-game-20261228-2125/liu-shi41462/makefun-curling/reward.svg)
+
+https://make.fun/bounty/best-curling-game-20261228-2125
+
 # House Call — a curling game
 
 An original, complete curling game that plays offline in a desktop browser from
